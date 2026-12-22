@@ -1,85 +1,70 @@
-# Hello_I'm_Piyush_Agarwal <br/>
-🔧 I am a dedicated and detail-oriented developer with a strong interest in building scalable, user-centric solutions. <br/>
-💼 My areas of expertise include full-stack development and machine learning. <br/>
-🧠 I enjoy solving complex problems and continuously enhancing my skills through hands-on projects and research. <br/>
-📱 Currently focused on Android development. <br/>
-🤝 I am open to collaborative opportunities, innovative ideas, and meaningful tech initiatives. <br/>
-📚 Lifelong learner committed to continuous professional growth. <br/>
+<h1 align="center">Piyush Agarwal</h1>
 
-Let’s connect and innovate together. <br/>
+<p align="center">
+  <b>Forward Deployed Engineer at UnifyApps</b><br/>
+  On-device LLMs · RAG and AI agents · Full-stack engineering
+</p>
 
----
-
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ag-piyush)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:agpiyush162003@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=flat-square&logo=LeetCode&logoColor=black)](https://leetcode.com/u/agpiyush)
+<p align="center">
+  <a href="https://piyush-agarwal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/ag-piyush"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/agpiyush"><img src="https://img.shields.io/badge/LeetCode-Knight%20%C2%B7%201950%2B-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode Knight, 1950+"/></a>
+  <a href="mailto:agpiyush162003@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-# 💻 Tech Stack:
+I build AI products that ship: quantized language models running on phone NPUs, permission-aware
+retrieval systems, MCP agents, and the full-stack applications around them.
 
-### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-%235C6AC4.svg?style=for-the-badge&logo=daisyui&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+- **Now:** Forward Deployed Engineer at **UnifyApps**, building workflow automation and AI agents for enterprise clients.
+- **Before:** Software Developer Intern at **Samsung R&D Institute, Noida**, deploying quantized LLMs on device.
+- **Education:** B.Tech in Computer Science, **Delhi Technological University** (2022–2026, CGPA 8.53).
 
----
+## Experience
 
-### ⚙️ Backend & DevOps
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+**Forward Deployed Engineer · UnifyApps, Gurugram** · Jul 2026 – present
+- Built **Athena**, a bill-approval platform for Jubilant FoodWorks that handles about 500 electricity and LPG store bills a day across India.
+- Replaced a three-level manual approval chain with OCR-based automated approval (about 10 seconds a bill): **83% less approval time**, **6× faster** processing.
 
----
+**Software Developer Intern · Samsung R&D Institute, Noida** · Jan 2026 – Jun 2026
+- Deployed INT4/INT8-quantized LLMs on NPUs with AIMET and the Qualcomm QNN SDK for an on-device toxic-content detection and rephrasing app, with a **30% higher prefill rate** than on CPU.
+- Integrated a vision-language model into an Android AI agent for on-device screenshot understanding and task automation, at under 2 seconds of latency.
+- Cut model memory by **40–50%** while holding perplexity steady (about 60% MMLU).
+- Co-authored a paper on on-device LLMs, under review at COLING 2027.
 
-### 🧠 AI & Machine Learning
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=keras&logoColor=white)
+## Featured projects
 
----
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Enterprise RAG Copilot**](https://github.com/PagarwaL003/enterprise-rag) | Permission-aware knowledge assistant over a 550-page company handbook: hybrid search with reranking, ACL filtering, guardrails and a semantic cache, answered by a local Llama 3.2. Evaluation-driven. | Python, FastAPI, Qdrant, Redis, Ollama, Docker |
+| [**Twiggy Genie**](https://github.com/PagarwaL003/twiggy-genie) | Order food from any AI assistant over MCP: a commerce API, a remote MCP server and a streaming chat agent that confirms before it orders. Built for India AI Open, Round 2. · [Live](https://twiggy-genie-gilt.vercel.app) | TypeScript, Next.js, PostgreSQL, MCP |
+| [**TraceReady**](https://github.com/PagarwaL003/traceready) | Proves from Jira links that a regulated-software release is audit-ready, with a Rovo agent and an MCP server. Built for Codegeist 2026. | Atlassian Forge, Jira, Confluence, Rovo, MCP |
+| [**PrepWise AI**](https://github.com/PagarwaL003/PrepWise-AI) | Interview preparation with Gemini-generated, role-specific questions, concept explanations and session notes. · [Live](https://prepwise-a.vercel.app) | React, Express, MongoDB, Gemini |
+| [**ThreatGuard**](https://github.com/PagarwaL003/Threat-Guard) | Detects scam emails and classifies URLs as benign, phishing, malware or defacement, with 92% phishing-detection accuracy. | Python, FastAPI, Streamlit, Gemini |
+| [**LangMate**](https://github.com/PagarwaL003/LangMate) | Language-exchange platform with real-time chat and video calls. · [Live](https://langmate-a.vercel.app) | React, Express, MongoDB, Tailwind CSS |
 
-### 🧠 Programming Languages
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+## Tech stack
 
+| Area | Tools |
+| --- | --- |
+| Languages | Python, Java, TypeScript, JavaScript, SQL, C++ |
+| AI / ML | PyTorch, Hugging Face Transformers, ONNX Runtime, AIMET, Qualcomm QNN SDK, LangChain, Ollama |
+| Backend | FastAPI, Node.js, Express, Next.js, REST APIs, Model Context Protocol (MCP) |
+| Frontend | React, Next.js, Tailwind CSS, Vite |
+| Data and infrastructure | PostgreSQL, MongoDB, Qdrant, Redis, Docker, Vercel, Git |
 
----
+## Achievements
 
-### 🗃️ Database & Tools:
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=Pagarwal003&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pagarwal003&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pagarwal003&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Pagarwal003&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- **LeetCode Knight** (1950+): global rank 911 in Weekly Contest 446, top 3% worldwide
+- **Amazon ML Summer School 2025**: selected among the top 3,000 candidates
+- **JEE Main 2022**: AIR 2697, 99.71 percentile
+- **Smart India Hackathon**: selected from 300+ teams in the internal round
+- **Machine Learning Specialization**, Stanford University (Coursera)
 
 ---
 
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=Pagarwal003&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  Open to conversations about AI products, on-device ML and full-stack engineering.<br/>
+  <a href="https://piyush-agarwal.vercel.app">piyush-agarwal.vercel.app</a> · <a href="mailto:agpiyush162003@gmail.com">agpiyush162003@gmail.com</a>
+</p>
