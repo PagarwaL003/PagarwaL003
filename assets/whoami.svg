@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="577" viewBox="0 0 1200 577" role="img" aria-label="About Piyush: Role: Forward Deployed Engineer @ UnifyApps; Previously: Software Developer Intern @ Samsung R&amp;D Institute; Education: B.Tech CSE · Delhi Technological University · 8.53; Focus: On-device LLMs · RAG · AI agents · MCP; Languages: Python · Java · TypeScript · SQL · C++; AI / ML: PyTorch · Transformers · ONNX · AIMET · QNN SDK; Stack: FastAPI · Next.js · React · Node.js · PostgreSQL; LeetCode: Knight · 1950+ · top 3% globally; Location: Delhi NCR, India">
+<title>About Piyush: Role: Forward Deployed Engineer @ UnifyApps; Previously: Software Developer Intern @ Samsung R&amp;D Institute; Education: B.Tech CSE · Delhi Technological University · 8.53; Focus: On-device LLMs · RAG · AI agents · MCP; Languages: Python · Java · TypeScript · SQL · C++; AI / ML: PyTorch · Transformers · ONNX · AIMET · QNN SDK; Stack: FastAPI · Next.js · React · Node.js · PostgreSQL; LeetCode: Knight · 1950+ · top 3% globally; Location: Delhi NCR, India</title>
+<style>
+  .ln { animation: show .45s ease-out both; }
+  @keyframes show { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .ln, .blink { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#818cf8"/><stop offset="0.55" stop-color="#c084fc"/><stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+  <radialGradient id="tglow" cx="0.1" cy="0.2" r="0.6">
+    <stop offset="0" stop-color="#818cf8" stop-opacity="0.14"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="576" rx="16" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="1199" height="576" rx="16" fill="url(#tglow)"/>
+<path d="M16.5 0.5H1183.5A16 16 0 0 1 1199.5 16.5V46.5H0.5V16.5A16 16 0 0 1 16.5 0.5Z" fill="#161b22" stroke="#30363d"/>
+<circle cx="28" cy="24" r="6.5" fill="#ff5f57"/><circle cx="50" cy="24" r="6.5" fill="#febc2e"/><circle cx="72" cy="24" r="6.5" fill="#28c840"/>
+<text x="600.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8b949e">piyush@github: ~</text>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+  <rect x="56" y="92" width="240" height="240" rx="28" fill="url(#mono)"/>
+  <rect x="56" y="92" width="240" height="240" rx="28" fill="#000" opacity="0.12"/>
+  <text x="176" y="250" text-anchor="middle" font-size="112" font-weight="800" fill="#ffffff" letter-spacing="-4">PA</text>
+  <circle cx="72" cy="372" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text x="86" y="377" font-size="16.5" fill="#9198a1">Open to AI, on-device ML and</text>
+  <text x="86" y="400" font-size="16.5" fill="#9198a1">full-stack conversations</text>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="20">
+<text class="ln" x="380" y="114"><tspan fill="#3fb950">❯</tspan><tspan fill="#e6edf3"> neofetch</tspan><tspan fill="#6e7681"> --user piyush</tspan></text>
+<text class="ln" style="animation-delay:.05s" x="380" y="157" font-weight="700"><tspan fill="#22d3ee">piyush</tspan><tspan fill="#e6edf3">@</tspan><tspan fill="#818cf8">github</tspan></text>
+<line class="ln" style="animation-delay:.08s" x1="380" y1="169" x2="536.0" y2="169" stroke="#30363d" stroke-width="2"/>
+<text class="ln" style="animation-delay:0.12s" x="380" y="206"><tspan fill="#818cf8" font-weight="700">Role</tspan><tspan x="524.0" fill="#c9d1d9">Forward Deployed Engineer @ UnifyApps</tspan></text>
+<text class="ln" style="animation-delay:0.17s" x="380" y="243"><tspan fill="#818cf8" font-weight="700">Previously</tspan><tspan x="524.0" fill="#c9d1d9">Software Developer Intern @ Samsung R&amp;D Institute</tspan></text>
+<text class="ln" style="animation-delay:0.22s" x="380" y="280"><tspan fill="#818cf8" font-weight="700">Education</tspan><tspan x="524.0" fill="#c9d1d9">B.Tech CSE · Delhi Technological University · 8.53</tspan></text>
+<text class="ln" style="animation-delay:0.27s" x="380" y="317"><tspan fill="#818cf8" font-weight="700">Focus</tspan><tspan x="524.0" fill="#c9d1d9">On-device LLMs · RAG · AI agents · MCP</tspan></text>
+<text class="ln" style="animation-delay:0.32s" x="380" y="354"><tspan fill="#818cf8" font-weight="700">Languages</tspan><tspan x="524.0" fill="#c9d1d9">Python · Java · TypeScript · SQL · C++</tspan></text>
+<text class="ln" style="animation-delay:0.37s" x="380" y="391"><tspan fill="#818cf8" font-weight="700">AI / ML</tspan><tspan x="524.0" fill="#c9d1d9">PyTorch · Transformers · ONNX · AIMET · QNN SDK</tspan></text>
+<text class="ln" style="animation-delay:0.42s" x="380" y="428"><tspan fill="#818cf8" font-weight="700">Stack</tspan><tspan x="524.0" fill="#c9d1d9">FastAPI · Next.js · React · Node.js · PostgreSQL</tspan></text>
+<text class="ln" style="animation-delay:0.47s" x="380" y="465"><tspan fill="#818cf8" font-weight="700">LeetCode</tspan><tspan x="524.0" fill="#c9d1d9">Knight · 1950+ · top 3% globally</tspan></text>
+<text class="ln" style="animation-delay:0.52s" x="380" y="502"><tspan fill="#818cf8" font-weight="700">Location</tspan><tspan x="524.0" fill="#c9d1d9">Delhi NCR, India</tspan></text>
+<g class="ln" style="animation-delay:0.57s"><rect x="380" y="535" width="30" height="16" rx="3" fill="#ff5f57"/><rect x="414" y="535" width="30" height="16" rx="3" fill="#febc2e"/><rect x="448" y="535" width="30" height="16" rx="3" fill="#28c840"/><rect x="482" y="535" width="30" height="16" rx="3" fill="#22d3ee"/><rect x="516" y="535" width="30" height="16" rx="3" fill="#818cf8"/><rect x="550" y="535" width="30" height="16" rx="3" fill="#c084fc"/><rect x="584" y="535" width="30" height="16" rx="3" fill="#e6edf3"/><rect x="618" y="535" width="30" height="16" rx="3" fill="#30363d"/></g>
+<text x="666" y="549" fill="#3fb950">❯</text><rect class="blink" x="686" y="535" width="10" height="18" fill="#e6edf3"/>
+</g>
+</svg>
