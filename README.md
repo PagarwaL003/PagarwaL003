@@ -1,5 +1,5 @@
 <a href="https://piyush-agarwal.vercel.app">
-  <img src="./assets/header.svg" width="100%" alt="Piyush Agarwal, Forward Deployed Engineer at UnifyApps. AI products that ship: on-device LLMs, RAG systems and MCP agents."/>
+  <img src="./assets/header.svg" width="100%" alt="Piyush Agarwal, Software Engineer. AI products that ship: on-device LLMs, RAG systems and MCP agents."/>
 </a>
 
 <p align="center">
